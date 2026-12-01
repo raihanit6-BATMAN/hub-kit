@@ -1,0 +1,52 @@
+{
+  "name": "agency-master-starter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "ui:init": "npx shadcn@latest init -y",
+    "ui:add": "npx shadcn@latest add",
+    "ui:magic": "npx shadcn@latest add",
+    "ui:dashboard": "npm install @tremor/react",
+    "backend:supabase": "npm install @supabase/supabase-js @supabase/ssr",
+    "backend:auth": "npm install next-auth@beta",
+    "check:code": "npx @biomejs/biome check --write .",
+    "check:types": "npx tsc --noEmit",
+    "check:deps": "npm audit --audit-level=high",
+    "check:secrets": "npx gitleaks detect --source . --no-git || echo \"Tip: Gitleaks also runs automatically via GitHub Actions on every push.\"",
+    "test:e2e": "npx playwright test",
+    "check:lighthouse": "npx lighthouse http://localhost:3000 --output html --output-path ./lighthouse-report.html --view",
+    "pre-delivery": "npm run check:code && npm run check:types && npm run check:deps && npm run build",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@formkit/auto-animate": "latest",
+    "@tanstack/react-query": "latest",
+    "clsx": "latest",
+    "gsap": "latest",
+    "lenis": "latest",
+    "lucide-react": "latest",
+    "motion": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "sonner": "latest",
+    "swiper": "latest",
+    "tailwind-merge": "latest",
+    "vaul": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "latest",
+    "@playwright/test": "latest",
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "husky": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  }
+}

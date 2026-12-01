@@ -1,0 +1,20 @@
+language: "en-US"
+reviews:
+  profile: "chill"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "src/**/*.ts"
+      instructions: "Check for strict TypeScript safety, OWASP Zod input validation on user/API boundaries, and avoid exposing server secrets."
+    - path: "src/**/*.tsx"
+      instructions: "Verify React Server vs Client Component boundaries, accessibility (ARIA/semantic HTML), prefers-reduced-motion compliance, and zero hardcoded client marketing copy outside src/config/site-content.ts."
+    - path: "next.config.ts"
+      instructions: "Ensure OWASP HTTP security headers and image optimization formats remain intact."
+chat:
+  auto_reply: true

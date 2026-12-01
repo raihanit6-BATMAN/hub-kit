@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+out/
+dist/
+
+# Environment variables (keep secrets out of Git)
+.env*
+!.env.example
+
+# QA & Audit Reports
+lighthouse-report.html
+playwright-report/
+test-results/
+coverage/
+
+# TypeScript & Next.js generated types
+*.tsbuildinfo
+next-env.d.ts
