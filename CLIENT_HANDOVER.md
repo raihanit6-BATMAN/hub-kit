@@ -41,16 +41,17 @@ Open **`src/config/site-content.ts`** — this is the **Single Source of Truth**
 
 ## 4. Developer Architecture Map
 
-| Folder / File                | Purpose                                                                       |
-| :--------------------------- | :---------------------------------------------------------------------------- |
-| `src/config/site-content.ts` | All editable client copy, contact details, SEO metadata, and media paths      |
-| `src/app/`                   | Next.js App Router pages, `layout.tsx`, and global styles (`globals.css`)     |
-| `src/components/motion/`     | `SmoothScrollProvider` (Lenis + GSAP), `ScrollTextReveal`, `MotionPrimitives` |
-| `src/components/providers/`  | `QueryProvider` (TanStack Query client)                                       |
-| `src/components/ui/`         | `shadcn/ui` and Magic UI components installed on demand                       |
-| `src/lib/validations/`       | OWASP-compliant Zod input validation schemas (e.g., `contact.ts`)             |
-| `src/server/`                | Server Actions, API handlers, Supabase, and NextAuth logic                    |
-| `tests/`                     | Playwright end-to-end smoke tests                                             |
+| Folder / File                | Purpose                                                                            |
+| :--------------------------- | :--------------------------------------------------------------------------------- |
+| `src/config/site-content.ts` | All editable client copy, contact details, SEO metadata, and media paths           |
+| `src/app/`                   | Next.js App Router pages, `layout.tsx`, and global styles (`globals.css`)          |
+| `src/components/3d/`         | `TiltCard3D` (perspective hover cards) & `SplineWrapper` (lazy 3D + WebP fallback) |
+| `src/components/motion/`     | `SmoothScrollProvider` (Lenis + GSAP), `ScrollTextReveal`, `MotionPrimitives`      |
+| `src/components/providers/`  | `QueryProvider` (TanStack Query client)                                            |
+| `src/components/ui/`         | `shadcn/ui` and Magic UI components installed on demand                            |
+| `src/lib/validations/`       | OWASP-compliant Zod input validation schemas (e.g., `contact.ts`)                  |
+| `src/server/`                | Server Actions, API handlers, Supabase, and NextAuth logic                         |
+| `tests/`                     | Playwright end-to-end smoke tests                                                  |
 
 ---
 

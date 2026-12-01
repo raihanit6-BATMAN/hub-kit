@@ -1,8 +1,8 @@
 import { ArrowDownRight, Check, Film, ImageIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { TiltCard3D } from "@/components/3d/TiltCard3D";
 import {
-  InteractiveCard,
   RevealBlock,
   StaggerContainer,
   StaggerItem,
@@ -62,7 +62,7 @@ export default function HomePage() {
             <ScrollTextReveal
               as="h1"
               text={siteContent.hero.headline}
-              className="font-display text-4xl leading-[1.08] tracking-tight text-[var(--color-ink)] sm:text-6xl lg:text-7xl"
+              className="font-display text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.05] tracking-[-0.03em] text-[var(--color-ink)]"
             />
 
             <p className="max-w-prose text-base leading-relaxed text-[var(--color-muted)] sm:text-lg">
@@ -93,13 +93,13 @@ export default function HomePage() {
           <StaggerContainer className="grid gap-6 md:grid-cols-3">
             {siteContent.sections.map((section) => (
               <StaggerItem key={section.id} className="flex">
-                <InteractiveCard className="flex w-full flex-col justify-between rounded-3xl border border-[var(--color-border)] bg-white p-6 sm:p-7">
+                <TiltCard3D className="flex h-full w-full flex-col justify-between p-6 sm:p-8">
                   <div className="space-y-4">
                     <div className="flex items-center justify-between gap-3">
-                      <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--color-accent)]">
+                      <span className="text-xs font-semibold uppercase tracking-[0.14em] tabular-nums text-[var(--color-accent)]">
                         {section.eyebrow}
                       </span>
-                      <span className="inline-flex items-center gap-1 rounded-full bg-[var(--color-surface)] px-2.5 py-1 text-[11px] font-medium text-[var(--color-muted)]">
+                      <span className="inline-flex items-center gap-1 rounded-full border border-black/[0.06] bg-[var(--color-surface)] px-2.5 py-1 text-[11px] font-medium text-[var(--color-muted)]">
                         {section.mediaType === "video" ? (
                           <Film className="h-3 w-3" aria-hidden="true" />
                         ) : (
@@ -109,7 +109,7 @@ export default function HomePage() {
                       </span>
                     </div>
 
-                    <h2 className="font-display text-2xl leading-snug text-[var(--color-ink)]">
+                    <h2 className="font-display text-2xl leading-snug tracking-[-0.02em] text-[var(--color-ink)]">
                       {section.title}
                     </h2>
 
@@ -132,7 +132,7 @@ export default function HomePage() {
                       </li>
                     ))}
                   </ul>
-                </InteractiveCard>
+                </TiltCard3D>
               </StaggerItem>
             ))}
           </StaggerContainer>

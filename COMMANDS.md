@@ -10,6 +10,7 @@ Type any of these commands in Antigravity chat (defined in `.antigravity/rules.m
 | :------------------------------------ | :------------------------------------------------------------------------------------------------------------------ |
 | `/new-client [Business Description]`  | Start a new client website with a bespoke palette, font pairing, and industry copy in `src/config/site-content.ts`. |
 | `/upgrade-motion`                     | Enhance pages with Lenis smooth scrolling, GSAP `ScrollTrigger` reveals, and `motion/react` micro-interactions.     |
+| `/add-3d`                             | Install optional 3D packages (`npm run ui:3d`), wire `SplineWrapper` with WebP fallbacks, and apply `TiltCard3D`.   |
 | `/fix-typography`                     | Audit and fix heading hierarchy, `text-balance`, line lengths, alignment, and responsive wrapping.                  |
 | `/mobile-polish`                      | Audit mobile viewports (375px–430px), adopt `vaul` drawers, check `swiper` touch gestures, and remove overflow.     |
 | `/add-backend [supabase\|auth\|both]` | Install Supabase/NextAuth, scaffold `src/server/`, update `.env.example`, and add Zod-validated routes.             |
@@ -33,6 +34,7 @@ Type any of these commands in Antigravity chat (defined in `.antigravity/rules.m
 - `npm run ui:add [component]` — Add a `shadcn/ui` component (e.g., `npm run ui:add dialog`).
 - `npm run ui:magic [url]` — Add a Magic UI component via the shadcn registry CLI.
 - `npm run ui:dashboard` — Install `@tremor/react` for analytics dashboards.
+- `npm run ui:3d` — Install optional 3D stack (`three`, `@types/three`, `@react-three/fiber`, `@react-three/drei`, `@splinetool/react-spline`).
 - `npm run backend:supabase` — Install `@supabase/supabase-js` and `@supabase/ssr`.
 - `npm run backend:auth` — Install `next-auth@beta`.
 

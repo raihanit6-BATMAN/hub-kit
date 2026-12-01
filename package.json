@@ -10,6 +10,7 @@
     "ui:add": "npx shadcn@latest add",
     "ui:magic": "npx shadcn@latest add",
     "ui:dashboard": "npm install @tremor/react",
+    "ui:3d": "npm install three @types/three @react-three/fiber @react-three/drei @splinetool/react-spline",
     "backend:supabase": "npm install @supabase/supabase-js @supabase/ssr",
     "backend:auth": "npm install next-auth@beta",
     "check:code": "npx @biomejs/biome check --write .",
